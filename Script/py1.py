@@ -1,4 +1,13 @@
-import os
+######################
+# 功能: 从 Word 文档中提取标题、发稿时间和副标题，并保存为 Excel 文件。
+# 
+# 处理逻辑:
+# 1. 从 Word 文档中提取标题、发稿时间和副标题。
+# 2. 判断每个段落是否是全加粗的，如果是，则认为是标题。
+# 3. 将提取的数据保存为 Excel 文件。
+# 
+######################
+# import os
 import re
 from docx import Document
 import pandas as pd

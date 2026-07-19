@@ -1,3 +1,12 @@
+######################
+# 功能: 读取 xlsx 文件并处理班级信息
+# 
+# 处理逻辑:
+# 1. 获取文件中记录的班级人数并提取班级名称
+# 2. 将处理结果保存到一个新的 xlsx 文件中
+# 3. 使用 openpyxl 库对处理后的文件进行样式处理，将异常单元格涂黄
+# 
+######################
 import pandas as pd
 import os
 from openpyxl import load_workbook

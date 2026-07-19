@@ -1,3 +1,13 @@
+######################
+# 功能: 合并两个 Excel 文件，解决合并单元格导致的 nan 问题，并将 Sheet1 的数据同步到 Sheet2 的相应位置。
+# 
+# 处理逻辑:
+# 1. 读取 Sheet1，构建查找字典，键为 (年级, 学院, 专业 + 备注)，值为班级人数。
+# 2. 读取 Sheet2，解决合并单元格导致的 nan 问题，使用 openpyxl 回填数据。
+# 3. 使用 openpyxl 回填数据，将 Sheet1 的数据同步到 Sheet2 的相应位置。
+# 4. 将 Sheet1 的数据同步到 Sheet2 的相应位置。
+# 
+######################
 import pandas as pd
 from openpyxl import load_workbook
 import re
